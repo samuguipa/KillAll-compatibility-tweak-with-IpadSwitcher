@@ -1,0 +1,9 @@
+Package: com.usuario.cerrartodo
+Name: CerrarTodo
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Boton para cerrar todas las apps del selector, con candados
+Maintainer: usuario
+Author: usuario
+Section: Tweaks
+Depends: mobilesubstrate
